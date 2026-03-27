@@ -1,0 +1,16 @@
+2026-03-28 01:11:48 - mlops_pipeline - INFO - ============================================================
+2026-03-28 01:11:48 - mlops_pipeline - INFO - MLOps Pipeline Started
+2026-03-28 01:11:48 - mlops_pipeline - INFO - ============================================================
+2026-03-28 01:11:48 - mlops_pipeline - INFO - Config loaded successfully: seed=42, window=5, version=v1
+2026-03-28 01:11:48 - mlops_pipeline - INFO - Random seed set to 42 for deterministic execution
+2026-03-28 01:11:48 - mlops_pipeline - INFO - Data loaded successfully: 10000 rows
+2026-03-28 01:11:48 - mlops_pipeline - INFO - Rolling mean computed with window=5
+2026-03-28 01:11:48 - mlops_pipeline - INFO - Signal generated: 4989 positive signals out of 10000 rows
+2026-03-28 01:11:48 - mlops_pipeline - INFO - ============================================================
+2026-03-28 01:11:48 - mlops_pipeline - INFO - Metrics Summary:
+2026-03-28 01:11:48 - mlops_pipeline - INFO -   Rows Processed: 10000
+2026-03-28 01:11:48 - mlops_pipeline - INFO -   Signal Rate: 0.4989
+2026-03-28 01:11:48 - mlops_pipeline - INFO -   Latency: 122.00 ms
+2026-03-28 01:11:48 - mlops_pipeline - INFO - ============================================================
+2026-03-28 01:11:48 - mlops_pipeline - INFO - Metrics written to metrics.json
+2026-03-28 01:11:48 - mlops_pipeline - INFO - Pipeline completed successfully
